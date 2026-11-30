@@ -2,10 +2,10 @@
 <html lang="es-MX">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Proyecto | ORMAE Arquitectura</title>
   <meta name="description" content="Proyecto de ORMAE Arquitectura. Arquitectura estratégica: planeación y desarrollo de proyectos en Valle de Toluca, CDMX y Edo. Méx.">
-  <meta name="theme-color" content="#1c1814">
+  <meta name="theme-color" content="#130e0a">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="es_MX">
   <meta property="og:title" content="ORMAE Arquitectura">
@@ -16,59 +16,69 @@
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;600&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/cine.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <a class="skip" href="#main">Saltar al contenido</a>
 
-  <header class="nav" data-nav>
-    <div class="nav__bar">
-      <a class="nav__mark" href="index.html" aria-label="ORMAE Arquitectura, inicio">
-        <svg class="logo-tile nav__logo" viewBox="0 0 1200 1200" width="44" height="44" focusable="false" aria-hidden="true"><rect class="logo-tile__ground" width="1200" height="1200"/><path class="logo-tile__mark" fill-rule="evenodd" d="M587,704 L582,712 L582,969 L581,977 L587,983 L631,983 L636,981 L638,977 L638,710 L635,704Z M218,706 L218,978 L220,982 L538,982 L543,979 L543,709 L541,704 L222,704Z M274,764 L281,760 L477,760 L482,761 L487,768 L487,877 L485,881 L473,884 L278,884 L274,875Z M219,213 L217,217 L217,657 L220,662 L765,662 L770,671 L770,756 L774,760 L821,760 L827,756 L827,302 L829,293 L836,293 L861,314 L896,353 L918,388 L935,432 L944,472 L944,907 L937,912 L680,912 L673,917 L673,979 L679,983 L996,983 L1000,981 L1000,219 L997,214 L776,214 L770,216 L770,592 L766,602 L281,602 L274,597 L274,275 L282,270 L611,270 L666,281 L719,299 L722,296 L722,242 L714,233 L653,217 L591,211 L223,211Z"/></svg>
-        <span class="nav__name wordmark"><span class="wordmark-main">ORMAE</span><span class="wordmark-sub">Arquitectura</span></span>
-      </a>
-      <nav class="nav__links" id="menu" aria-label="Principal">
-        <a href="index.html#proyectos" style="--i: 0">Proyectos</a>
-        <a href="index.html#servicios" style="--i: 1">Servicios</a>
-        <a href="index.html#estudio" style="--i: 2">Estudio</a>
-        <a href="index.html#contacto" style="--i: 3">Contacto</a>
-        <p class="nav__panel-foot">Valle de Toluca | CDMX | Edo. Méx.<br><a href="https://www.instagram.com/ormae_arquitectura/" rel="me noopener" target="_blank">Instagram @ormae_arquitectura</a></p>
-      </nav>
-      <a class="nav__call" href="tel:7293318801" aria-label="Llamar al 729 331 8801">
-        <span class="nav__call-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-        <span class="nav__call-label">729 331 8801</span>
-      </a>
-      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
-        <span class="nav__burger" aria-hidden="true"><i></i><i></i></span>
-        <span class="nav__toggle-label">Menú</span>
-      </button>
-    </div>
+  <header class="topbar">
+    <p class="topbar__area">Valle de Toluca | CDMX | Edo. Méx.</p>
+    <a class="topbar__mark" href="index.html" aria-label="ORMAE Arquitectura, inicio">
+      <svg class="logo-tile topbar__logo" viewBox="0 0 1200 1200" width="40" height="40" focusable="false" aria-hidden="true"><rect class="logo-tile__ground" width="1200" height="1200"/><path class="logo-tile__mark" fill-rule="evenodd" d="M587,704 L582,712 L582,969 L581,977 L587,983 L631,983 L636,981 L638,977 L638,710 L635,704Z M218,706 L218,978 L220,982 L538,982 L543,979 L543,709 L541,704 L222,704Z M274,764 L281,760 L477,760 L482,761 L487,768 L487,877 L485,881 L473,884 L278,884 L274,875Z M219,213 L217,217 L217,657 L220,662 L765,662 L770,671 L770,756 L774,760 L821,760 L827,756 L827,302 L829,293 L836,293 L861,314 L896,353 L918,388 L935,432 L944,472 L944,907 L937,912 L680,912 L673,917 L673,979 L679,983 L996,983 L1000,981 L1000,219 L997,214 L776,214 L770,216 L770,592 L766,602 L281,602 L274,597 L274,275 L282,270 L611,270 L666,281 L719,299 L722,296 L722,242 L714,233 L653,217 L591,211 L223,211Z"/></svg>
+      <span class="wordmark"><span class="wordmark-main">ORMAE</span><span class="wordmark-sub">Arquitectura</span></span>
+    </a>
+    <a class="topbar__call" href="tel:7293318801" aria-label="Llamar al 729 331 8801">729 331 8801</a>
+    <nav class="topbar__links" aria-label="Principal">
+      <a href="index.html#proyectos">Proyectos</a><a href="index.html#servicios">Servicios</a><a href="index.html#indice">Índice</a><a href="index.html#estudio">Estudio</a><a href="index.html#zona">Zona</a><a href="index.html#contacto">Contacto</a>
+    </nav>
   </header>
 
-  <main id="main" class="project">
+  <nav class="pill" aria-label="Accesos rápidos" data-pill>
+    <div class="pill__now" aria-hidden="true">
+      <span class="pill__num" data-pill-num>01</span>
+      <span class="pill__name" data-pill-name><span class="pill__label">Proyecto</span></span>
+    </div>
+    <a class="pill__key pill__call" href="tel:7293318801" aria-label="Llamar al 729 331 8801"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+    <button class="pill__key pill__menu" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-menu-open><span class="pill__burger" aria-hidden="true"><i></i><i></i></span></button>
+  </nav>
+
+  <dialog class="menu" id="menu" aria-labelledby="menu-title" data-menu data-lenis-prevent>
+    <div class="menu__card">
+      <div class="menu__head">
+        <p class="tag" id="menu-title">Menú</p>
+        <button class="menu__close" type="button" data-menu-close>Cerrar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+      <div class="cols">
+        <nav aria-label="Secciones">
+          <h2 class="cols__h">Secciones</h2>
+          <ul class="cols__big" data-menu-links>
+            <li><a href="index.html">Inicio</a></li><li><a href="index.html#proyectos">Proyectos</a></li><li><a href="index.html#servicios">Servicios</a></li><li><a href="index.html#indice">Índice</a></li><li><a href="index.html#estudio">Estudio</a></li><li><a href="index.html#zona">Zona</a></li><li><a href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="cols__h">Redes</h2>
+          <ul><li><a href="https://www.instagram.com/ormae_arquitectura/" rel="me noopener" target="_blank">Instagram @ormae_arquitectura</a></li></ul>
+        </div>
+        <div>
+          <h2 class="cols__h">Contacto</h2>
+          <ul data-contact-list><li><a class="cols__phone" href="tel:7293318801">729 331 8801</a></li><li>Valle de Toluca | CDMX | Edo. Méx.</li></ul>
+        </div>
+      </div>
+      <a class="btn btn--primary btn--wide" href="tel:7293318801" data-dir="call"><span class="btn__label">Llamar ahora</span><span class="btn__icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span></a>
+    </div>
+  </dialog>
+
+  <main id="main" class="project" data-section="Proyecto">
     <div class="container" data-project>
       <a class="crumb" href="index.html#proyectos"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg><span>Volver a proyectos</span></a>
       <noscript><p class="notice">Esta página necesita JavaScript para mostrar el proyecto. Número de contacto: <a href="tel:7293318801">729 331 8801</a>.</p></noscript>
     </div>
   </main>
 
-  <section class="contact contact--compact" aria-labelledby="cta-title" data-dark data-project-cta hidden>
-    <div class="container">
-      <h2 id="cta-title">Hablemos de su proyecto</h2>
-      <div class="contact__rows">
-        <p class="contact__phone">Número de contacto: <a href="tel:7293318801">729 331 8801</a></p>
-        <p class="contact__area">Valle de Toluca | CDMX | Edo. Méx.</p>
-        <div class="contact__actions">
-          <a class="btn btn--secondary contact__ig" href="https://www.instagram.com/ormae_arquitectura/" rel="me noopener" target="_blank" data-dir="out"><span class="btn__label">Instagram</span><span class="btn__icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a>
-          <a class="btn btn--primary contact__btn" href="tel:7293318801" data-dir="call"><span class="btn__label">Llamar ahora</span><span class="btn__icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <dialog class="lightbox" aria-label="Imagen ampliada" data-lightbox>
+  <dialog class="lightbox" aria-label="Imagen ampliada" data-lightbox data-lenis-prevent>
     <div class="lightbox__inner">
       <div class="lightbox__top">
         <span data-lb-count></span>
@@ -82,27 +92,44 @@
     </div>
   </dialog>
 
-  <footer class="footer" data-dark>
-    <div class="container footer__grid">
-      <svg class="logo-tile footer__mark" viewBox="0 0 1200 1200" width="44" height="44" focusable="false" role="img" aria-label="Logotipo de ORMAE Arquitectura"><rect class="logo-tile__ground" width="1200" height="1200"/><path class="logo-tile__mark" fill-rule="evenodd" d="M587,704 L582,712 L582,969 L581,977 L587,983 L631,983 L636,981 L638,977 L638,710 L635,704Z M218,706 L218,978 L220,982 L538,982 L543,979 L543,709 L541,704 L222,704Z M274,764 L281,760 L477,760 L482,761 L487,768 L487,877 L485,881 L473,884 L278,884 L274,875Z M219,213 L217,217 L217,657 L220,662 L765,662 L770,671 L770,756 L774,760 L821,760 L827,756 L827,302 L829,293 L836,293 L861,314 L896,353 L918,388 L935,432 L944,472 L944,907 L937,912 L680,912 L673,917 L673,979 L679,983 L996,983 L1000,981 L1000,219 L997,214 L776,214 L770,216 L770,592 L766,602 L281,602 L274,597 L274,275 L282,270 L611,270 L666,281 L719,299 L722,296 L722,242 L714,233 L653,217 L591,211 L223,211Z"/></svg>
-      <p class="footer__statement">Planeación y desarrollo de proyectos.</p>
-      <div class="footer__contact">
-        <a href="tel:7293318801">729 331 8801</a>
-        <span>Valle de Toluca | CDMX | Edo. Méx.</span>
-        <a class="footer__ig" href="https://www.instagram.com/ormae_arquitectura/" rel="me noopener" target="_blank">Instagram @ormae_arquitectura</a>
+  <footer class="finale" id="contacto" aria-labelledby="contact-title" data-section="Contacto" data-scene>
+    <div class="finale__bg" aria-hidden="true"><img src="assets/video/portada-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"></div>
+    <div class="container finale__inner">
+      <div>
+        <p class="tag">Contacto</p>
+        <h2 id="contact-title" class="cine-h" data-lines>Hablemos de su proyecto</h2>
+        <p class="contact__phone">Número de contacto: <a href="tel:7293318801">729 331 8801</a></p>
       </div>
-      <nav class="footer__links" aria-label="Pie de página">
-        <a href="index.html#proyectos">Proyectos</a>
-        <a href="index.html#servicios">Servicios</a>
-        <a href="index.html#estudio">Estudio</a>
-        <a href="index.html#contacto">Contacto</a>
-      </nav>
-      <p class="footer__legal"><small>© <span data-year>2026</span> ORMAE Arquitectura.</small></p>
+      <div class="poster">
+        <div class="cols">
+          <nav aria-label="Pie de página">
+            <h3 class="cols__h">Secciones</h3>
+            <ul class="cols__big" data-menu-links>
+              <li><a href="index.html">Inicio</a></li><li><a href="index.html#proyectos">Proyectos</a></li><li><a href="index.html#servicios">Servicios</a></li><li><a href="index.html#indice">Índice</a></li><li><a href="index.html#estudio">Estudio</a></li><li><a href="index.html#zona">Zona</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h3 class="cols__h">Redes</h3>
+            <ul><li><a href="https://www.instagram.com/ormae_arquitectura/" rel="me noopener" target="_blank">Instagram @ormae_arquitectura</a></li></ul>
+          </div>
+          <div>
+            <h3 class="cols__h">Contacto</h3>
+            <ul data-contact-list><li><a class="cols__phone" href="tel:7293318801">729 331 8801</a></li><li>Valle de Toluca | CDMX | Edo. Méx.</li></ul>
+          </div>
+        </div>
+        <a class="btn btn--primary btn--wide" href="tel:7293318801" data-dir="call"><span class="btn__label">Llamar ahora</span><span class="btn__icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span></a>
+      </div>
     </div>
+    <div class="container finale__legal">
+      <p><small>© <span data-year>2026</span> ORMAE Arquitectura.</small></p>
+      <p><small>Arquitectura estratégica</small></p>
+    </div>
+    <p class="finale__word" aria-hidden="true">ORMAE</p>
   </footer>
 
   <script src="data/proyectos.js"></script>
-  <script src="js/site.js"></script>
-  <script src="js/proyecto.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/proyecto.js" defer></script>
 </body>
 </html>

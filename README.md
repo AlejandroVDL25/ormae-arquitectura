@@ -9,9 +9,10 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias de compilación). Se pu
 | `index.html` | Portada: Inicio, Proyectos, Servicios, Estudio y Contacto |
 | `proyecto.html` | Plantilla de detalle; muestra el proyecto indicado en `?p=<slug>` |
 | `data/proyectos.js` | **Único archivo que hay que editar** para textos de estudio, alcances, correo, redes, foto de portada y proyectos |
-| `css/tokens.css` | Colores, tipografías (Jost Light para títulos, Geist para texto) y escalas |
-| `css/site.css` | Estilos del sitio |
-| `js/site.js`, `js/proyecto.js` | Comportamiento (índice, filtros, inclinación 3D, galería, visores) |
+| `css/tokens.css` | Colores del tema oscuro, tipografías (Jost 300 y 600 para títulos, Geist para texto) y escalas |
+| `css/site.css` | Estilos base: botones, portada en video, monograma, página de proyecto |
+| `css/cine.css` | Capa cinematográfica: píldora de navegación, menú, cursor, revelados, grilla, servicios, índice, zona, preguntas y cierre |
+| `js/site.js`, `js/proyecto.js` | Comportamiento (scroll suave, píldora, menú, filtros, servicios, índice, galería, visores) |
 | `assets/brand/` | Logotipo, favicons y las cuatro capas del monograma (`capa-*.png`) que forman el 3D de la portada |
 | `assets/proyectos/<slug>/` | Aquí van las imágenes de cada proyecto |
 
@@ -52,6 +53,18 @@ Después de la intro del logotipo y del recorrido, el hero encadena las tomas de
 - Las tomas actuales se hicieron con movimiento de cámara sobre los renders de los proyectos publicados. Para sustituirlas por renders animados nuevos, usa `prompts/prompt-maestro-hero.md`.
 - Deja `tomas: []` para usar solo el video principal.
 
+## Diseño cinematográfico
+
+La portada sigue `prompts/prompt-maestro-cinematografico.md` (copia local, no se publica):
+
+- **Tema oscuro**: en `css/tokens.css`, `--color-paper` es el suelo negro y `--color-ink` el texto hueso. El terracota `--color-accent` se usa en rellenos y barras; `--color-accent-on-ink` es su versión clara para texto sobre negro.
+- **Píldora inferior**: muestra el número y el nombre de la sección (atributo `data-section` de cada sección), un botón de llamada y el menú.
+- **Scroll suave** con Lenis 1.3.4 (jsDelivr), solo con ratón o trackpad. Si no carga o se pide reducir movimiento, el sitio funciona igual con el scroll del navegador.
+- **Servicios**: una pestaña por tipo de proyecto publicado; avanza sola cada 6 s y tiene botón de pausa.
+- **Índice**: lista de proyectos con miniatura que sigue al cursor. Si dos o más proyectos tienen `estado` ("en proceso" o "terminado"), aparece el filtro por estado; `avance` (0 a 100) dibuja la barra de obra.
+- **Secciones que aparecen solas al llenarse** en `window.SITIO`: `resenas` (reseñas reales con permiso), `preguntas` (con la respuesta del despacho), `direccion` (mapa en Zona) y `whatsapp` (enlace en menú y pie, solo si se confirma que el número tiene WhatsApp).
+- Con "reducir movimiento" no hay scroll suave, cursor, parallax, cinta en movimiento ni avance automático.
+
 ## Video de la portada
 
 La portada usa `assets/video/portada.webm`, `portada.mp4` y `portada-movil.mp4` (con `portada-intro.jpg` y `portada-poster.jpg` como imágenes fijas). Los primeros 3,6 s son la intro del logotipo: se ven una vez y después el video repite solo el recorrido desde el segundo 4,2 (valores `INTRO_END` y `LOOP_FROM` en `js/site.js`). Para cambiar el video, reemplaza los archivos conservando los nombres; codifícalos con un fotograma clave por segundo para que el bucle salte sin cortes. Con "reducir movimiento" se muestra la imagen fija.
@@ -63,11 +76,13 @@ La portada usa `assets/video/portada.webm`, `portada.mp4` y `portada-movil.mp4` 
 - **Foto protagonista** para la portada (horizontal, 2400 px o más).
 - **Texto de presentación del despacho** (sección Estudio) y **alcances del servicio** (sección Servicios).
 - **Nombre del despacho**, si se desea mostrar como texto junto al logotipo y en el título para buscadores.
-- **Correo y redes**, si se quieren mostrar (no hay formulario porque no se entregó un correo de destino).
+- **Correo y redes**, si se quieren mostrar (no hay formulario de cotización porque no se entregó un correo de destino).
+- **Preguntas frecuentes** con respuesta del despacho, **reseñas** reales, **dirección** para el mapa y confirmación de **WhatsApp**.
+- **Estado y año** de cada proyecto (en proceso o terminado, y avance si está en obra).
 - **Logotipo en vector** (SVG, AI o PDF): la versión actual se amplió desde un PNG de 150 px.
 - **Dominio final**, para completar las etiquetas para compartir (`og:url`, imagen con dirección absoluta).
 
 ## Notas
 
 - El enlace de llamada usa el número tal como se entregó: `tel:7293318801`. Para llamadas desde fuera de México conviene `tel:+527293318801`; cámbialo solo si lo autorizas.
-- Para probar localmente: `python -m http.server 5510` en esta carpeta y abrir `http://localhost:5510`.
+- Para probar localmente: `npx http-server -p 5510` en esta carpeta y abrir `http://localhost:5510` (el video necesita un servidor que acepte rangos de bytes).

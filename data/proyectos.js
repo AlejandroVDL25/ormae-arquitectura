@@ -61,7 +61,23 @@ window.SITIO = {
 
   // Correo y redes: se muestran solo si se llenan.
   correo: "",
-  redes: [{ nombre: "Instagram @ormae_arquitectura", url: "https://www.instagram.com/ormae_arquitectura/" }]
+  redes: [{ nombre: "Instagram @ormae_arquitectura", url: "https://www.instagram.com/ormae_arquitectura/" }],
+
+  // WhatsApp: número a 10 dígitos SOLO si se confirma que tiene WhatsApp. Agrega el enlace en el menú y el pie.
+  whatsapp: "",
+
+  // Dirección del despacho: si se llena, la sección Zona muestra un mapa de Google Maps.
+  direccion: "",
+
+  // Reseñas reales de clientes, con su permiso. La sección aparece sola al llenarla.
+  // Ejemplo: { nombre: "Nombre Apellido", proyecto: "Casa en Metepec", anio: 2025, cita: "Texto de la reseña." }
+  resenas: [],
+
+  // Preguntas frecuentes con la respuesta del despacho. La sección aparece sola al llenarla.
+  // Sugeridas: qué tipos de proyecto realizan; en qué zonas trabajan; cómo se calcula el costo de un proyecto;
+  // cuánto tarda el diseño; cómo es el proceso desde la primera llamada; si trabajan con particulares y empresas.
+  // Ejemplo: { pregunta: "¿En qué zonas trabajan?", respuesta: "Respuesta del despacho." }
+  preguntas: []
 };
 
 window.PROYECTOS = [
@@ -73,6 +89,8 @@ window.PROYECTOS = [
     tipo: "Vivienda",                // se usa para filtrar
     ubicacion: "Metepec, Edo. Méx.", // se usa para filtrar
     anio: 2025,                      // se usa para filtrar
+    estado: "",                      // opcional: "en proceso" o "terminado" (activa el filtro del Índice)
+    avance: null,                    // opcional, solo con estado "en proceso": porcentaje real de 0 a 100
     resumen: "Una línea que acompaña al proyecto en el índice.",
     descripcion: ["Párrafo 1.", "Párrafo 2."],
     decisiones: ["Decisión de diseño 1.", "Decisión de diseño 2."],
