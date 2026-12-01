@@ -99,8 +99,8 @@ html:not(.js) .pill__menu { display: none; }
 
 /* ---------- Revelado por palabras y aparición desde abajo ---------- */
 .js [data-lines] .w { display: inline-block; overflow: hidden; vertical-align: top; padding-block: 0.2em 0.12em; margin-block: -0.2em -0.12em; }
-.js [data-lines] .w > span { display: inline-block; transform: translateY(115%); transition: transform var(--dur-reveal) var(--ease-expo); transition-delay: calc(var(--wi, 0) * 70ms); }
-.js [data-lines].is-in .w > span { transform: none; }
+.js [data-lines] .w > span { display: inline-block; visibility: hidden; transform: translateY(140%); transition: transform var(--dur-reveal) var(--ease-expo); transition-delay: calc(var(--wi, 0) * 70ms); }
+.js [data-lines].is-in .w > span { visibility: visible; transform: none; }
 .js [data-reveal] { opacity: 0; transform: translateY(40px); transform-origin: 50% 100%; transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out); transition-delay: calc(var(--i, 0) * 80ms); }
 .js [data-reveal].is-in { opacity: 1; transform: none; }
 
@@ -114,7 +114,8 @@ html:not(.js) .pill__menu { display: none; }
 .hero__line + .hero__line > span { transition-delay: 0.12s; }
 .js .hero.is-intro .hero__content > h1 { opacity: 1; transform: none; }
 .js .hero.is-intro .hero__line { opacity: 1; transform: none; }
-.js .hero.is-intro .hero__line > span { transform: translateY(110%); }
+/* Oculto de verdad mientras espera: así ninguna tilde asoma por el borde de la máscara */
+.js .hero.is-intro .hero__line > span { visibility: hidden; transform: translateY(140%); }
 .hero__sub { margin-top: var(--space-lg); font: 500 var(--text-sm)/1.5 var(--font-body); letter-spacing: var(--tracking-tag); text-transform: uppercase; color: var(--color-on-ink); }
 .hero__sub span { color: var(--color-accent-on-ink); }
 .hero__controls { bottom: calc(var(--marquee-h) + var(--space-xl)); }
@@ -337,7 +338,7 @@ html:not(.js) .pill__menu { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .marquee__track, .rv-row { animation: none !important; }
   .pill__label.is-in, .pill__label.is-out, .menu[open] { animation: none; }
-  .js [data-lines] .w > span, .js .hero.is-intro .hero__line > span { transform: none; transition: none; }
+  .js [data-lines] .w > span, .js .hero.is-intro .hero__line > span { visibility: visible; transform: none; transition: none; }
   .js [data-reveal] { opacity: 1; transform: none; transition: none; }
   .svc__img, .pcard__img img { transition: none; transform: none; }
   .zone__bg img, .finale__bg img, .finale__word { filter: none; transform: none; will-change: auto; }
