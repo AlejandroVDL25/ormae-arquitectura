@@ -200,7 +200,9 @@
     const labelEl = document.querySelector('[data-shot-label]');
     const vertical = matchMedia('(max-width: 48rem) and (orientation: portrait)');
     const webm = !!vidA.canPlayType && vidA.canPlayType('video/webm; codecs="vp9"') === 'probably';
-    const PORTADA = webm ? 'assets/video/portada.webm' : 'assets/video/portada.mp4';
+    // 1080p en pantallas grandes; 720p en celular para cuidar datos
+    const chico = matchMedia('(max-width: 48rem)').matches ? '-720' : '';
+    const PORTADA = `assets/video/portada${chico}.${webm ? 'webm' : 'mp4'}`;
 
     // Segundo elemento de video para el fundido cruzado entre tomas
     const vidB = vidA.cloneNode(false);

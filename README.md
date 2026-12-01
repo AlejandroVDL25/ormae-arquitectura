@@ -19,7 +19,8 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias de compilación). Se pu
 ## Publicar un proyecto
 
 1. Crea la carpeta `assets/proyectos/<slug>/` (ejemplo: `casa-metepec`).
-2. Exporta cada foto en **WebP** en dos tamaños, sin recortar: `nombre.webp` (1440 a 2400 px en el lado largo, calidad 80) y `nombre-720.webp` (720 px de ancho). El celular descarga la de 720 y la computadora la grande (campo `srcset`).
+2. Exporta cada foto en **WebP** sin recortar: `nombre.webp` (1440 a 2560 px en el lado largo, calidad 85), `nombre-1440.webp` (1440 px de ancho, si la grande es mayor) y `nombre-720.webp` (720 px de ancho). El navegador elige la adecuada según la pantalla (campo `srcset`).
+   Las portadas actuales y las fotos de las tomas se ampliaron al doble con el modelo de superresolución EDSR, porque los originales de Instagram miden como máximo 1440 px. Cuando tengas los archivos originales de los renders, sustitúyelas por ellos.
 3. En `data/proyectos.js`, copia la plantilla comentada, llénala y **borra los tres proyectos con `pendiente: true`**.
 4. Indica en cada imagen su función con `rol`: `portada`, `vista general`, `exterior`, `interior`, `detalle` o `plano`, además de `ancho` y `alto` reales en píxeles (evita saltos de diseño) y un `alt` que describa lo que se ve.
 
@@ -67,7 +68,7 @@ La portada sigue `prompts/prompt-maestro-cinematografico.md` (copia local, no se
 
 ## Video de la portada
 
-La portada usa `assets/video/portada.webm`, `portada.mp4` y `portada-movil.mp4` (con `portada-intro.jpg` y `portada-poster.jpg` como imágenes fijas). Los primeros 3,6 s son la intro del logotipo: se ven una vez y después el video repite solo el recorrido desde el segundo 4,2 (valores `INTRO_END` y `LOOP_FROM` en `js/site.js`). Para cambiar el video, reemplaza los archivos conservando los nombres; codifícalos con un fotograma clave por segundo para que el bucle salte sin cortes. Con "reducir movimiento" se muestra la imagen fija.
+La portada usa `assets/video/portada.webm` y `portada.mp4` en 1920×1080 para computadora, y `portada-720.webm` y `portada-720.mp4` para celular (con `portada-intro.jpg` y `portada-poster.jpg` a 1920 px como imágenes fijas). Se codificaron desde el original de Gemini (1280×720) escalado a 1080p con un afinado ligero. Los primeros 3,6 s son la intro del logotipo: se ven una vez y después el video repite solo el recorrido desde el segundo 4,2 (valores `INTRO_END` y `LOOP_FROM` en `js/site.js`). Para cambiar el video, reemplaza los archivos conservando los nombres; codifícalos con un fotograma clave por segundo para que el bucle salte sin cortes. Con "reducir movimiento" se muestra la imagen fija.
 
 ## Material pendiente
 
