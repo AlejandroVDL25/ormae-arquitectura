@@ -193,7 +193,8 @@
     const LOOP_FROM = 4.2;   // al volver al video principal se retoma desde el recorrido
     const FADE_AT = 1.0;     // segundos antes del final en que empieza el fundido a la siguiente toma
     const PREP_AT = 3.0;     // segundos antes del final en que se precarga la siguiente toma
-    const POSTER = 'assets/video/portada-poster.jpg';
+    const V = '?v=3';   // súbelo al reemplazar videos o pósters para que los navegadores no usen la copia guardada
+    const POSTER = 'assets/video/portada-poster.jpg' + V;
     const toggle = document.querySelector('[data-video-toggle]');
     const plane = document.querySelector('[data-hero-plane]');
     const shotsEl = document.querySelector('[data-shots]');
@@ -202,7 +203,7 @@
     const webm = !!vidA.canPlayType && vidA.canPlayType('video/webm; codecs="vp9"') === 'probably';
     // 1080p en pantallas grandes; 720p en celular para cuidar datos
     const chico = matchMedia('(max-width: 48rem)').matches ? '-720' : '';
-    const PORTADA = `assets/video/portada${chico}.${webm ? 'webm' : 'mp4'}`;
+    const PORTADA = `assets/video/portada${chico}.${webm ? 'webm' : 'mp4'}${V}`;
 
     // Segundo elemento de video para el fundido cruzado entre tomas
     const vidB = vidA.cloneNode(false);
@@ -216,10 +217,10 @@
     const urlDe = (t) => {
       if (t.main) return null;
       const v = vertical.matches && (t.mp4Vertical || t.webmVertical);
-      if (v) return webm && t.webmVertical ? t.webmVertical : (t.mp4Vertical || t.webmVertical);
-      return webm && t.webm ? t.webm : (t.mp4 || t.webm);
+      if (v) return (webm && t.webmVertical ? t.webmVertical : (t.mp4Vertical || t.webmVertical)) + V;
+      return (webm && t.webm ? t.webm : (t.mp4 || t.webm)) + V;
     };
-    const posterDe = (t) => (t.main ? POSTER : (vertical.matches && t.posterVertical) || t.poster || '');
+    const posterDe = (t) => { if (t.main) return POSTER; const p = (vertical.matches && t.posterVertical) || t.poster; return p ? p + V : ''; };
 
     let active = vidA, cur = 0, pausedByUser = false, intro = true, prepared = -1, fading = false;
 
